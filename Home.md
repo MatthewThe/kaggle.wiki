@@ -1,8 +1,8 @@
 Welcome to the kaggle wiki!
 
 ### 23 July 2015
-* Added validation fractions in the `/data` directory
-* First tests with SVM give the following results:
+* MT: Added validation fractions in the `/data` directory
+* MT: First tests with SVM give the following results:
 ```
 #Passengers 713
 Survived 267
