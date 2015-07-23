@@ -16,6 +16,7 @@ RBF SVM
 Correctly predicted: 118
 Incorrectly predicted: 60
   ```
+* Leaving out the age feature (which has missing values, which I "solved" by setting it to 25 by default) results in the same performance for RBF vs. Linear SVM.
 
 ### Meeting 14 July
 
